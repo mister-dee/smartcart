@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Milk",
+    "price": 45.00
+  },
+  {
+    "name": "Bread",
+    "price": 30.00
+  },
+  {
+    "name": "Eggs",
+    "price": 60.00
+  }
+]
